@@ -55,13 +55,13 @@ cluster a pull secret.
 
 | PR   | Branch                              | Change                                                                                                                                                                                                               |
 | ---- | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #671 | `fix/rebooting-node-verify-errors`  | A rebooting node whose Job is gone keeps waiting on verify errors (e.g. Talos 1.14 `PermissionDenied` window) until the reboot deadline, like the Job path.                                                          |
 | #681 | `feat/pre-batch-hooks`              | `spec.hooks.preBatch` (#630): hook Jobs before every batch with `TUPPR_NODES`, retried until `preBatchRetry.timeout` (the deadline holds while other gates hold the run); state in `status.preBatchHooks`. Approved. |
 | #682 | `fix/post-hooks-after-failed-batch` | A failed batch runs the post-hooks before `Failed`; reset or spec change deletes the run's hook Jobs; "Upgrade stopped after failures" message.                                                                      |
 
 Merged upstream (2026-11-03/04, with maintainer fixes on top; see each PR's
 comments): #668 cluster health gate, #669 control-plane serialization, #672
-upgrade-path validation, #683 non-blocking health checks.
+upgrade-path validation, #683 non-blocking health checks; #671 rebooting-node
+verify errors (0.5.14).
 
 ### How they interact
 

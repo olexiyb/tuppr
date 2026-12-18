@@ -11,7 +11,7 @@
 set -euo pipefail
 
 # Merge order.
-PRS=(671 681 682)
+PRS=(681 682)
 UPSTREAM=home-operations/tuppr
 BRANCH=integration
 
